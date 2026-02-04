@@ -1,0 +1,349 @@
+<html>  
+  <head>
+    <title>My Portfolio</title>
+    <style> 
+        :root {
+            --background-color: #040404;
+            --panel: #14141b;
+            --text: #f5f5f7;
+            --muted: #b6b6c2;
+            --accent: #ff3b30;
+            --border: #404040;
+            --shadow: #000000;
+            --input-bg: #1e1e22;
+            --radius: 18px;
+            --padding-right-left: 16px;
+            --padding-top-bottom: 24px;
+        }
+
+        body.light-theme {
+            --background-color: #f6f6f8;
+            --panel: #ffffff;
+            --text: #040404;
+            --muted: #606060;
+            --accent: #ff3b30;
+            --border: #d0d0d5;
+            --shadow: #a0a0a5;
+            --input-bg: #f6f6f8;
+        }
+        *{
+            box-sizing: border-box; 
+           
+        }
+
+        body {
+            background-color: var(--background-color);
+            color: var(--text);
+            font-family: system-ui, Roboto, sans-serif;
+            margin: 0;
+            
+        }
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid var(--border);
+            background-color: var(--panel);
+            box-shadow: 0 2px 4px var(--shadow);
+        }
+        header a {
+             color: var(--text);
+                text-decoration: none;
+                font-weight: lighter;
+        }
+        .logo {
+            color: var(--accent);
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .dot {
+            height: 12px;
+            width: 12px;
+            background-color: var(--accent);
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 10px;
+        }
+
+        .logo-wrap {
+            display: flex;
+            align-items: center;
+        }
+
+        header nav a {
+           color: var(--muted);
+        } 
+        header nav a:hover {
+            color: var(--text);
+        }
+
+        main {
+            padding: 24px 0px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+        section {
+            max-width: 800px;
+            padding: var(--padding-top-bottom) var(--padding-right-left);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            background-color: var(--panel);
+        }
+
+        footer {
+            padding: 0 var(--padding-right-left);
+            border-top: 1px solid var(--border);
+            background-color: var(--panel);
+            color: var(--muted);
+            margin: 0 auto 24px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .avatar {
+            width: 140px;
+            height: 140px;
+            border-radius: var(--radius);
+            object-fit: cover;
+            border: 1px solid var(--border);
+            margin: 16px 0;
+
+        }  
+        
+        #home{
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+
+        .container {
+            margin: 0 auto;
+            max-width: 1200px;
+            padding: 0 16px;
+        }
+
+        .header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+}
+
+.nav {
+  display: flex;
+  gap: 18px;
+}
+
+.nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.nav a:hover {
+  color: var(--text);
+}
+
+.theme-btn {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 8px 12px;
+  border-radius: 15px;
+  cursor: pointer;
+  max-width: fit-content;
+  transition: var(--background-color) 0.3s ease;
+}
+
+.card {
+    border: 1px solid var(--border);
+    padding: 16px;
+    border-radius: var(--radius);
+    min-width: 260px;
+    flex: 1;
+}
+
+.skills {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 50%;
+}
+
+label {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background-color: var(--input-bg);
+    color: var(--text);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px
+}
+
+ 
+
+input:focus, 
+textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 5px var(--accent);
+}   
+
+.btn-submit {
+    background-color: var(--accent);
+    color: var(--text);
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 12px;
+    max-width: fit-content;
+    transition: background-color 0.3s ease;
+}   
+
+
+    </style>
+  </head>  
+  <body>
+
+    <header id="header">
+  <div class="container header-inner">
+    <div class="logo-wrap">
+      <span class="dot"></span>
+      <a class="logo" href="#home">My Portfolio</a>
+    </div>
+
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="theme-btn" type="button">🌙Theme</button>
+  </div>
+</header>
+    <main class="container">
+    <section id="home">
+        <img class="avatar" src="/Users/duygukucukcolak/Downloads/Gemini_Generated_Image_f4yw3mf4yw3mf4yw.png" alt="Profile Picture">  
+       <div>
+            <h1>Hi, I'm Duygu</h1>
+            <p>This is my portfolio.</p>
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2>My Experiences</h2>
+        <ul>
+            <li>Product Management</li>
+            <li>Product Strategy</li>
+            <li>B2B SaaS Products</li>
+        </ul>
+    </section>
+    <section id="skills">
+  <h2>Skills</h2>
+
+  <div class="skills">
+    <div class="card">
+      <h3>HTML</h3>
+      <p>Proficient in creating semantic and accessible HTML markup.</p>
+    </div>
+
+    <div class="card">
+      <h3>CSS</h3>
+      <p>Experienced in styling web pages using CSS, including Flexbox and Grid layouts.</p>
+    </div>
+
+    <div class="card">
+      <h3>JavaScript</h3>
+      <p>Familiar with JavaScript fundamentals and DOM manipulation.</p>
+    </div>
+    </div>
+    </section>
+    <section id="contact">
+        <h2>Contact Me</h2>
+       <form class="contact-form" action="/">
+            <label for="name">Name:</label>
+         <input type="text" id="name" name="name" placeholder="Type your name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" placeholder="Enter your message"required></textarea>
+            <input type="submit" class="btn-submit" value="Submit">
+        </form>
+
+        </section>
+    </main> 
+
+     <footer>
+      <p>&copy; 2026 Duygu Kucukcolak</p>
+      <a href="#" style="color: var(--muted); text-decoration: none;">Back to Top</a>
+    </footer>
+  </body>
+
+  <script>
+    const themeBtn = document.querySelector('.theme-btn');
+    const body = document.body;
+
+    themeBtn.addEventListener('click', () => {
+        body.classList.toggle('light-theme');
+        localStorage.setItem('theme', body.classList.contains('light-theme') ? 'light' : 'dark');   
+    });
+
+    // Load theme preference on page load
+    document.addEventListener('DOMContentLoaded', () => {
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'light') {
+            body.classList.add('light-theme');
+        }
+    });
+
+    const form = document.querySelector('.contact-form'); 
+    form.addEventListener('submit', function(event) {
+        event.preventDefault(); 
+        const name = document.getElementById('name').value;
+        const email = document.getElementById('email').value;
+        const message = document.getElementById('message').value;
+        console.log('Name:', name);
+        console.log('Email:', email);
+        console.log('Message:', message);   
+
+        sendData(name, email, message);
+        form.reset();
+    });
+
+    function sendData(name, email, message) {
+    const data = { name, email, message };
+
+    fetch('https://webhook.site/0b888ddf-a5e0-42d1-a7ca-e695b984ce35', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify(data)
+    })
+    .then(response => response.text()) // webhook.site usually returns text, not JSON
+    .then(text => console.log('Server response:', text))
+    .catch(error => console.error('Error fetching data:', error));
+  }
+  </script>
+
+
+</html>
